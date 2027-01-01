@@ -8,3 +8,12 @@ a = 6
 # print(type(a)) # this will print <class 'int'>
 a = float(a)
 print(type(a)) # this will print <class 'float'>
+
+num_int = 10      # int
+num_float = 2.5   # float
+
+# Python automatically converts num_int to 10.0 (float)
+result = num_int + num_float 
+
+print(result)        # Output: 12.5
+print(type(result))  # Output: <class 'float'>
