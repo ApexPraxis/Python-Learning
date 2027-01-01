@@ -7,3 +7,6 @@ print(a + b) #this will print the sum of a and b
 print ( b - a ) #this will print the difference of b and a
 
 print ( a * b ) #this will print the product of a and b
+
+print ( b / a ) #this will print the quotient of b and a
+print (b // a) #this will print the floor division of b and a
