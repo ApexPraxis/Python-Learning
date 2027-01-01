@@ -5,4 +5,6 @@
 # str() - converts a value to a string
 
 a = 6
-print(type(a)) # this will print <class 'int'>
+# print(type(a)) # this will print <class 'int'>
+a = float(a)
+print(type(a)) # this will print <class 'float'>
