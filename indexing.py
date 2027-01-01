@@ -1,4 +1,4 @@
-#i am learning how to use indexing in python
+#i am learning how to use STRING indexing in python
  
 a = "Arjit"
 
