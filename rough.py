@@ -2,7 +2,7 @@
 
 #SLICING in string
 
-a = "ARJIT CHAMLAGAIN"
+a = "ARJIT DADA"
 
-#now for example if we want to print CHAMLAGAIN from the string we can use slicing
-print(a[6:16]) #this will print CHAMLAGAIN from the string
+#now for example if we want to print DADA from the string we can use slicing
+print(a[6:10]) #this will print DADA from the string
