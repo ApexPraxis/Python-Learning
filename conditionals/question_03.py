@@ -1,0 +1,1 @@
+#accept an integer from the user and identify whether it is an even or odd number
