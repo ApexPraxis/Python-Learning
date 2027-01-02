@@ -16,5 +16,5 @@ for i in range(21):
 #for i in range(16,1), the loop usually doesn't work because the default value for steps in python
 #is set as +1 so whenever trying to use reverse for loop, following method can be done
 
-for i in range (16,1,-1):
+for i in range (16,0,-1):
     print(i)
